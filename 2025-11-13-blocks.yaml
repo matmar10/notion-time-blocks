@@ -1,0 +1,63 @@
+date: '2025-11-13'
+timezone: Asia/Jakarta
+created_at: '2025-11-13T10:56:27.787Z'
+total_blocks: 20
+blocks:
+  - When: 2025-11-13 01:00:00 - 2025-11-14 09:00:00
+    Category: Sleep / Downtime
+    Name: Downtime
+  - When: 2025-11-14 09:00:00 - 2025-11-14 10:00:00
+    Category: Body / Health
+    Name: Body 1
+  - When: 2025-11-14 10:00:00 - 2025-11-14 11:00:00
+    Category: Mind / Intellect
+    Name: Mind 1
+  - When: 2025-11-14 11:00:00 - 2025-11-14 11:45:00
+    Category: Business / Money
+    Name: Biz 1
+  - When: 2025-11-14 11:45:00 - 2025-11-14 12:15:00
+    Category: Iman / Faith
+    Name: Iman 1
+  - When: 2025-11-14 12:00:00 - 2025-11-14 13:00:00
+    Category: Body / Health
+    Name: Body 1
+  - When: 2025-11-14 13:00:00 - 2025-11-14 14:00:00
+    Category: Business / Money
+    Name: Biz 2
+  - When: 2025-11-14 14:00:00 - 2025-11-14 14:45:00
+    Category: Business / Money
+    Name: Biz 3
+  - When: 2025-11-14 14:45:00 - 2025-11-14 15:30:00
+    Category: Iman / Faith
+    Name: Iman 2
+  - When: 2025-11-14 15:30:00 - 2025-11-14 16:00:00
+    Category: Body / Health
+    Name: Body 2
+  - Category: Business / Money
+    Name: Biz 4
+  - When: 2025-11-13 17:00:00 - 2025-11-14 18:00:00
+    Category: Business / Money
+    Name: Biz 5
+  - When: 2025-11-14 18:00:00 - 2025-11-14 19:00:00
+    Category: Business / Money
+    Name: Biz 6
+  - When: 2025-11-14 19:00:00 - 2025-11-14 19:45:00
+    Category: Business / Money
+    Name: Biz 7
+  - When: 2025-11-14 19:45:00 - 2025-11-14 20:45:00
+    Category: Family
+    Name: Family 1
+  - When: 2025-11-14 20:45:00 - 2025-11-14 22:00:00
+    Category: Business / Money
+    Name: Biz 8
+  - When: 2025-11-14 22:00:00 - 2025-11-14 23:00:00
+    Category: Mind / Intellect
+    Name: Mind 2
+  - Category: Business / Money
+    Name: Biz 9
+  - When: 2025-11-14 24:00:00 - 2025-11-14 24:30:00
+    Category: Body / Health
+    Name: Body 3
+  - When: 2025-11-14 24:30:00 - 2025-11-14 01:00:00
+    Category: Mind / Intellect
+    Name: Mind 3
